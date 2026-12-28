@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/", "destination": "/yellow", "permanent": false },
+    { "source": "/2", "destination": "/gray", "permanent": false }
+  ]
+}
