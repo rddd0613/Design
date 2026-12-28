@@ -1,6 +1,10 @@
 {
   "redirects": [
-    { "source": "/", "destination": "/yellow", "permanent": false },
+    { "source": "/", "has": [{ "type": "host", "value": "renad-consultations.vercel.app" }], "destination": "/yellow", "permanent": false },
     { "source": "/2", "destination": "/gray", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/", "has": [{ "type": "host", "value": "gray-version.vercel.app" }], "destination": "/gray/index.html" },
+    { "source": "/", "destination": "/yellow/index.html" }
   ]
 }
